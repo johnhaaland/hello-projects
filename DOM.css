@@ -1,0 +1,69 @@
+.counter-container {
+     background-color:grey;
+     border-radius:13px;
+     border:none;
+     width:350px;
+     height:38vh;
+     display:block;
+     margin-left:auto;
+     margin-right:auto;
+     margin-top:10%;
+}
+
+body {
+    background-color:black;
+}
+
+h1 {
+    font-size:15px;
+    text-align:center;
+    padding-top:35px;
+}
+
+input {
+    border:none;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    width:150px;
+    height:30px;
+}
+
+.counter-operation {
+    background-color:blueviolet;
+     border-radius:7px;
+     border:none;
+     width:120px;
+     height:35px;
+     font-size:30px;
+     color:white;
+     display:block;
+     margin-left:auto;
+     margin-right:auto;
+}
+
+.counter-operation-sub {
+    background-color:rgb(127, 108, 145);
+     border-radius:8px;
+     border:none;
+     width:110px;
+     height:35px;
+     font-size:30px;
+     color:white;
+     display:block;
+     margin-left:auto;
+     margin-right:auto;
+}
+
+.counter-operation,
+.counter-operation-sub {
+    display:grid;
+    grid-template-columns:(2, 1fr);
+    justify-content:center;
+}
+
+.reset-btn {
+     display:block;
+     margin-left:auto;
+     margin-right:auto;
+}

@@ -1,0 +1,261 @@
+body {
+    background-color:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor: pointer;
+}
+
+.calculator-container {
+    width:300px;
+    height:70vh;
+    margin-top:9%;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+    background-color:rgba(245, 245, 245, 0.767);
+    display:grid;
+    justify-content:center;
+}
+
+input {
+    border:1px solid white;
+    width:250px;
+    height:60px;
+    display:block;
+    margin-right:auto;
+    margin-left:auto;
+    font-size:20px;
+    font-weight:bolder;
+    justify-content:center;
+    margin-top:10%;
+}
+
+.clear-btn {
+    background-color:red;
+    height:52px;
+    margin:5px;
+    width:50px;
+    border:none;
+    cursor:pointer;
+    color:white;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size:25px;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.plus-or-minus-btn {
+    background-color:orange;
+    height:52px;
+    width:50px;
+    border:none;
+    cursor:pointer;
+    margin:5px;
+    color:white;
+    text-align:center;
+    font-size:25px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.percentage-btn {
+    background-color:orange;
+    height:52px;
+    width:50px;
+    border:none;
+    font-size:25px;
+    cursor:pointer;
+    color:white;
+    margin:5px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.division-btn {
+    background-color:orange;
+    height:52px;
+    width:50px;
+    border:none;
+    color:white;
+    margin:5px;
+    font-size:25px;
+    cursor:pointer;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.calc-number-btn {
+    background-color:white;
+    height:52px;
+    width:50px;
+    border:none;
+    margin:5px;
+    color:black;
+    font-size:25px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.multiplication-btn {
+    background-color:orange;
+    height:52px;
+    width:50px;
+    border:none;
+    color:white;
+    margin:5px;
+    font-size:25px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.calc-second-number-btn {
+    background-color:white;
+    height:52px;
+    width:50px;
+    border:none;
+    margin:5px;
+    color:black;
+    font-size:25px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.substraction-btn {
+    background-color:orange;
+    height:52px;
+    width:50px;
+    border:none;
+    margin:5px;
+    color:white;
+    font-size:25px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.addition-btn {
+    background-color:orange;
+    height:52px;
+    width:50px;
+    border:none;
+    color:white;
+    font-size:25px;
+    text-align:center;
+    margin:5px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.calc-third-number-btn {
+    background-color:white;
+    height:52px;
+    width:50px;
+    border:none;
+    color:black;
+    font-size:25px;
+    margin:5px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.equalto-btn {
+    background-color:green;
+    height:52px;
+    width:100px;
+    border:none;
+    color:white;
+    margin:5px;
+    font-size:25px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.zero-btn {
+    background-color:white;
+    height:52px;
+    width:50px;
+    border:none;
+    color:black;
+    margin:5px;
+    font-size:25px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.decimal-btn {
+    background-color:white;
+    height:52px;
+    width:50px;
+    margin:5px;
+    border:none;
+    color:black;
+    font-size:25px;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:900;
+    border-radius:12px;
+    border:none;
+}
+
+.calc-number-btn:hover {
+    background-color:grey;
+    cursor:pointer;
+}
+
+.calc-third-number-btn:hover {
+    background-color:grey;
+    cursor:pointer;
+}
+
+.calc-second-number-btn:hover {
+    background-color:grey;
+    cursor:pointer;
+}
+
+.zero-btn:hover {
+    background-color:grey;
+    cursor:pointer;
+}
+
+.equalto-btn:hover {
+    background-color:grey;
+    cursor:pointer;
+}
+
+.decimal-btn:hover {
+    background-color:grey;
+    cursor:pointer;
+}

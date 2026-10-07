@@ -1,30 +1,27 @@
-let count = 0;
+const displayInput =  document.getElementById("display-input");
+const itemList = document.getElementById("item-list");
+const addItems = document.getElementById("add-items-btn");
 
-const displayResult = document.getElementById("displayResult");
-const counterOperation = document.getElementById("counter-operation");
-const counterOperationSub = document.getElementById("counter-operation-sub");
-const button = document.getElementById("reset-btn")
+addItems.addEventListener("click", function(event) {
+    event.preventDefault();
 
-counterOperation.addEventListener("click", function() {
-    count++
-    displayResult.value = count;
-});
+    const itemText = displayInput.value;
 
-counterOperationSub.addEventListener("click", function() {
-    count--
-    displayResult.value = count;
-});
+    if (itemText.trim() === "") {
+        return;
+    }
 
-button.addEventListener("click", function() {
-    count = 0;
-    displayResult.value = count;
-});
+    const li = document.createElement("li");
 
-const products = [
-    {name: "sneakers", price: 100},
-    {name: "t-shirt", price: 50},
-    {name: "jeans", price: 80},
-    {name: "jacket", price: 150}
-];
+    li.textContent = itemText;
 
-const productList = document.getElementById("product-list");
+    itemList.appendChild(li);
+
+    displayInput.value = "";
+})
+
+
+
+
+
+

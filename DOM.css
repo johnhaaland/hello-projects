@@ -1,69 +1,70 @@
-.counter-container {
-     background-color:grey;
-     border-radius:13px;
-     border:none;
-     width:350px;
-     height:38vh;
-     display:block;
-     margin-left:auto;
-     margin-right:auto;
-     margin-top:10%;
+.items-lister-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-body {
-    background-color:black;
+.items-lister-container h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
 }
 
-h1 {
-    font-size:15px;
-    text-align:center;
-    padding-top:35px;
+.items-lister-container ul {
+    list-style-type: none;
+    padding: 0;
+    width: 100%;
 }
 
-input {
-    border:none;
-    display:block;
-    margin-left:auto;
-    margin-right:auto;
-    width:150px;
-    height:30px;
+.items-lister-container li {
+    background-color: #fff;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
 }
 
-.counter-operation {
-    background-color:blueviolet;
-     border-radius:7px;
-     border:none;
-     width:120px;
-     height:35px;
-     font-size:30px;
-     color:white;
-     display:block;
-     margin-left:auto;
-     margin-right:auto;
+.items-lister-container li:hover {
+    transform: translateY(-5px);
 }
 
-.counter-operation-sub {
-    background-color:rgb(127, 108, 145);
-     border-radius:8px;
-     border:none;
-     width:110px;
-     height:35px;
-     font-size:30px;
-     color:white;
-     display:block;
-     margin-left:auto;
-     margin-right:auto;
+.items-lister-container button {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
 }
 
-.counter-operation,
-.counter-operation-sub {
-    display:grid;
-    grid-template-columns:(2, 1fr);
-    justify-content:center;
+.items-lister-container button:hover {
+    background-color: #0056b3;
 }
 
-.reset-btn {
-     display:block;
-     margin-left:auto;
-     margin-right:auto;
+.items-lister-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.items-lister-container .delete-btn {
+    background-color:red;
+    float:right;
+}
+
+.items-lister-container .delete-btn:hover {
+    color:white;
+}
+
+.items-list-container {
+    
 }

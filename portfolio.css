@@ -115,6 +115,7 @@ header .dev {
     color:white;
     font-size:20px;
     letter-spacing:4px;
+    font-weight:lighter;
     font-family:'Arial, Helvetica, sans-serif';
     margin-bottom:0;
 }
@@ -188,15 +189,15 @@ header .dev {
 
 .about-me {
     font-size:18px;
-    color:whitesmoke;
-    text-align:justify;
-    font-family:lighter;
+    color:white;
+    text-align:left;
+    font-weight:lighter;
     padding-left:20px;
     padding-right:20px;
 }
 
 h2 {
-    font-size:20px;
+    font-size:25px;
     color:#4cb1f7;
     text-align:justify;
     padding-left:20px;
@@ -205,7 +206,8 @@ h2 {
 
 .description {
     font-size:17.5px;
-    color:whitesmoke;
+    color:white;
+    text-align:left;
     font-weight:lighter;
     padding-left:20px;
     padding-right:20px;
@@ -336,6 +338,7 @@ h4 {
     color:white;
     font-family:'inter';
     font-size:15px;
+    font-weight:lighter;
     padding-left:10px;
     padding-right:10px;
     text-align:justify;
@@ -385,6 +388,7 @@ h4 {
 a {
     text-decoration:underline whitesmoke 1px;
     color:white;
+    font-weight:lighter;
     margin-left:15px;
 }
 
@@ -430,6 +434,7 @@ h5 {
     color:white;
     text-align:center;
     font-family:"arial narrow";
+    font-weight:lighter;
     font-size:16px;
 }
 
@@ -443,7 +448,7 @@ h5 {
 
 .web-development-container {
     width:330px;
-    height:55vh;
+    height:57vh;
     box-shadow:0 0 20px rgba(59, 130, 246, 0.4);
     background-color:black;
     border:4px solid #4cb1f7;
@@ -458,14 +463,17 @@ h5 {
 
 .web-development-paragraph {
     color:white;
-    font-size:18px;
+    font-size:19px;
     padding-left:30px;
+    font-weight:lighter;
+    font-family:'Arial narrow';
 }
 
 .web-development-container ul li {
     color:white;
     font-size:18px;
     padding-left:30px;
+    font-weight:lighter;
 }
 
 .web-development-btn {
@@ -508,6 +516,7 @@ h6 {
     text-align:center;
     color:white;
     font-size:20px;
+    font-weight:lighter;
 }
 
 .contact-validation {
@@ -629,6 +638,7 @@ html {
     text-align:center;
     color:white;
     font-size:16px;
+    font-weight:lighter;
 }
 
 .fa-github {

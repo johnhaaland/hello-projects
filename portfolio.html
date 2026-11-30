@@ -1,242 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Project</title>
-    <link rel="stylesheet" href="portfolio.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
-    <header class="nav-bar">
-    <div class="logo">
-    <h1>John.<span class="dev">dev</span1></div>
-    <div class="menu-toggle">
-    <i class="fa-solid fa-bars"></i>
-    <div id="menu" class="dropdown-menu">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#techstacks">Tech Stacks</a>
-        <a href="#projects">Projects</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-        </div>
-        </div>
-    </header>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Portfolio</title>
+<meta name="description" content="Portfolio of Oke John Tunmise, a self-taught web developer and UI/UX designer building clean, fast, accessible websites.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio.css">
+<style>
+  
+</style>
 </head>
 <body>
-    <!--Profile Picture-->
-    <section id="home" class="home">
-    <div class="Profile-Page">
-    <div class="profile-Picture">
-    <img src="profile-pic.jpg"alt="my-profile-picture" class="picture">
-    </div>
-    
-    <!--Hero Section-->
-    <div class="hero-section">
-    <span class="hero-h2">Hi, I am<br>
-    <b class="name">OKE JOHN TUNMISE</br>
-    <p class="developer">WEB DEVELOPER AND UI/UX DESIGNER</p>
-    <button class="my-work">View Projects</button>
-    <button class="Hire-me">Get in touch</button></span>
-    </div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="John.dev, back to top">John<span>.dev</span></a>
+    <nav aria-label="Main">
+      <button class="btn-icon" id="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <ul id="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#stack">Tech stack</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="btn-icon" id="theme-btn" aria-label="Switch colour theme">Theme</button></li>
+      </ul>
+    </nav>
   </div>
-</section>
-   
-    <!--About Container-->
-    <section class="about">
-    <section id="about" class="about">
-    <h2 class="about-heading">About <span class="me">Me</span></h2>
+</header>
 
-    <div class="about-container">
-    <div class="about-box">
-    <h2>MY GOALS</h2>
-    <p class="about-me">I am a WEB DEVELOPER who enjoys turnning ideas
-    into fast, usuable products. My focus is on clean interfaces, solid
-    fundamentals, and code that's easy for the next person
-    (often future-me) to read.</p>
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="name" aria-label="Oke John Tunmise">
+        <span class="line" data-text="Oke John">Oke John</span>
+        <span class="line" data-text="Tunmise">Tunmise</span>
+      </h1>
+      <div class="hero-row">
+        <div>
+          <p class="role">Web developer and UI/UX designer</p>
+          <p class="lead" style="margin:0">I design and build clean, fast, accessible websites, from the first wireframe to the deployed product.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
     </div>
-    
-    <div class="about-box">
-    <h2>WHO I AM</h2>
-    <p class="description">Hi, there, I am OKE JOHN TUNMISE an 
-    aspiring and self-taught Web Developer
-    and UI/UX Designer. I love building clean
-    interactive websites and I am very dedicated
-    improving my skills.</p>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap split">
+      <div>
+        <div class="portrait" role="img" aria-label="Portrait of Oke John Tunmise">OJ<img src="Profile Picture.jpeg" alt="" onerror="this.remove()"></div>
+      </div>
+      <div>
+        <h2>About me</h2>
+        <p class="lead" style="margin:1.25rem 0">I’m a self-taught web developer and UI/UX designer who likes turning ideas into fast, usable products.</p>
+        <p>My focus is clean interfaces, solid fundamentals, and code that’s easy for the next person (often future me) to read. I learn by building, and I keep improving through hands-on projects.</p>
+        <p>Because I handle both design and code, nothing gets lost between a Figma file and the finished page.</p>
+        <dl class="facts">
+          <div><dt>Focus</dt><dd>Full Stack Developer<br>and UIUX Designer</dd></div>
+          <div><dt>Approach</dt><dd>Learn by building</dd></div>
+          <div><dt>Status</dt><dd>Open to work</dd></div>
+        </dl>
+      </div>
     </div>
+  </section>
+
+  <section id="stack">
+    <div class="wrap">
+      <h2>Tech stack</h2>
+      <div class="stack">
+        <div class="stack-row"><div><h3>Build</h3><p>The core of every site I ship.</p></div>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul></div>
+        <div class="stack-row"><div><h3>Design</h3><p>From idea to tested screens.</p></div>
+          <ul class="tags"><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>Design systems</li></ul></div>
+        <div class="stack-row"><div><h3>Workflow</h3><p>How I keep work organised.</p></div>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>Accessibility</li><li>Performance</li></ul></div>
+      </div>
     </div>
-</div>
-</section>
+  </section>
 
-    <section id="techstacks" class="techstacks">
-    <div class="skills">
-    <h3>Tech <span class="stacks-heading">stacks</span></h3>
-
-    <div class="skills-container">
-    <div class="skills-card">
-    <h4 class="skills-heading">HTML<br>
-    <i class="fa-brands fa-html5"></i></h3>
+  <section id="projects">
+    <div class="wrap">
+      <h2>Selected projects</h2>
+      <!-- Replace each project’s title, text, tags and links with your own. -->
+      <div class="projects">
+        <article class="project">
+          <h3>Project one</h3>
+          <div>
+            <p>Two sentences on what it does, the problem it solves, and your role in building it.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <h3>Project two</h3>
+          <div>
+            <p>Two sentences on what it does, the problem it solves, and your role in building it.</p>
+            <ul class="tags"><li>React</li><li>Figma</li></ul>
+            <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <h3>Project three</h3>
+          <div>
+            <p>Two sentences on what it does, the problem it solves, and your role in building it.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+          </div>
+        </article>
+      </div>
     </div>
+  </section>
 
-    <div class="skills-card">
-    <h3 class="skills-heading">CSS<br>
-    <img src="" class="css.logo">
-    <i class="fa-brands fa-css3-alt"></i></h3>
+  <section id="services">
+    <div class="wrap">
+      <h2>Two ways I can help</h2>
+      <p class="lead" style="margin-top:1.25rem">Design and code from the same person, so nothing is lost in the handoff.</p>
+      <div class="services">
+        <div class="service">
+          <h3>Web development</h3>
+          <p>Fast, accessible sites, from React front ends to the APIs behind them, built to hold up in production.</p>
+          <ul><li>Front-end engineering</li><li>API and back-end integration</li><li>Performance and accessibility audits</li><li>Ongoing maintenance</li></ul>
+          <a class="btn primary" href="#contact">Start a build</a>
+        </div>
+        <div class="service">
+          <h3>UI/UX design</h3>
+          <p>Interfaces people enjoy using, grounded in how they actually behave, from early wireframes to tested screens.</p>
+          <ul><li>User research and wireframing</li><li>Interactive prototyping</li><li>Design systems</li><li>Usability testing</li></ul>
+          <a class="btn primary" href="#contact">Start a design</a>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="skills-card">
-    <h3 class="skills-heading">JAVASCRIPT<br>
-    <i class="fa-brands fa-js" class="javascript"></i></h3>
+  <section id="contact" class="contact">
+    <div class="wrap split">
+      <div>
+        <h2>Let’s work together</h2>
+        <p class="lead" style="margin-top:1.25rem">Tell me about your project. I reply within a couple of days.</p>
+        <p class="direct">chat me on whatsapp? <a href="https://wa.me/2349039730406" id="phone-link">chat me on whatsapp?</a></p>
+      </div>
+      <form id="contact-form" novalidate>
+        <label>Your name<input id="f-name" name="name" type="text" autocomplete="name" required></label>
+        <label>Your email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        <label>Message<textarea id="f-msg" name="message" rows="5" required></textarea></label>
+        <button class="btn primary" type="submit">Send message</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
     </div>
+  </section>
 
-    <div class="skills-card">
-    <h3 class="skills-heading">FIGMA<br>
-    <i class="fa-brands fa-figma"></i></h3>
-    </div>
+</main>
 
-    <div class="skills-card">
-    <h3 class="skills-heading">GIT<br>
-    <i class="fa-brands fa-git-alt"></i></h3>
-    </div>
-
-    <div class="skills-card">
-    <h3 class="skills-heading">GITHUB<br>
-    <i class="fa-brands fa-github"></i>
-    </div>
-    </div>
-    </section>
-
-    <!--Projects Section-->
-    <section id="projects" class="projects">
-    <div class="project">
-    <h4>My <span class="project-heading">Projects</span></h4>
-    </div>
-
-    <div class="projects-wrapper">
-    <div class="projects-container">
-    <h4 class="projects-heading">PROJECT ONE</h4>
-    <p class="projects-paragraph">One of two sentences on what it does,
-    the problem it solves, and your role in building it.</p>
-    <button class="html">HTML</button>
-    <button class="css">CSS</button>
-    <button class="javascript">JAVASCRIPT</button>
-    <br><br>
-    <a href="">Live demo</a>
-    <a href="">Source</a>
-    </div>
-
-    <div class="projects-container">
-    <h4 class="projects-heading">PROJECT TWO</h4>
-    <p class="projects-paragraph">One of two sentences on what it does,
-    the problem it solves, and your role in building it.</p>
-    <button class="html">HTML</button>
-    <button class="css">CSS</button>
-    <button class="javascript">JAVASCRIPT</button>
-    <br><br>
-    <a href="">Live demo</a>
-    <a href="">Source</a>
-    </div>
-
-    <div class="projects-container">
-    <h4 class="projects-heading">PROJECT THREE</h4>
-    <p class="projects-paragraph">One of two sentences on what it does,
-    the problem it solves, and your role in building it.</p>
-    <button class="html">HTML</button>
-    <button class="css">CSS</button>
-    <button class="javascript">JAVASCRIPT</button>
-    <br><br>
-    <a href="">Live demo</a>
-    <a href="">Source</a>
-    </div>
-    </div>
-    </section>
-
-    <!--Services Section-->
-    <section id="services" class="services">
-    <div class="services-container">
-    <h5><span class="our-services-heading">Our </span>Services</h5>
-    <p class="services-paragraph"><span class="services-heading">
-    Two Ways I can Help</span><br>
-    Design and Code, handled by the same person,
-    so nothing gets lost in the<br>
-    handoff bettween them</p>
-
-<div class="web-development-wrapper">
-    <div class="web-development-container"><br><br>
-    <span class="Web-development-service-heading"><i class="fa-solid fa-code"></i>WEB DEVELOPMENT</span>
-    <p class="web-development-paragraph">Fast, accessible sites from
-    React front ends to the APIs behind them, built to hold
-    up in production.</p>
-
-    <ul>    
-        <li>Frontend Engineering</li>
-        <li>Ongoing maintenance</li>
-        <li>Performance & accessibility
-         audits</li>
-        <li>API & Backend Integration</li>
-    </ul>
-
-    <br>
-    <button class="web-development-btn">Start a Build→</button>
-    </div>
-
-    <div class="web-development-container"><br><br>
-    <span class="Web-development-service-heading"><i class="fa-solid fa-pen-ruler"></i>UI/UX DESIGN</span>
-    <p class="web-development-paragraph">Interfaces people enjoy using, grounded
-    in how they actually behave from early wireframes through 
-    to tested, polished screens.</p>
-
-    <ul>    
-        <li>User Research and WireFraming</li>
-        <li>Interactive Prototyping</li>
-        <li>Design Systems</li>
-        <li>Usuability testing</li>
-    </ul>
-    <button class="web-development-btn">Start a Design→</button>
-    </div>
-    </div>
-    </div>
-    </services>
-
-    <!--Contact Section-->
-    <section id="contact" class="contact">
-    <div class="contact-container">
-    <h6><span class="contact-heading">Contact </span>Us</h6>
-    <form class="contact-validation"><br><br>
-        <label for="your-name"></label>
-        <input type="text" id="name" placeholder="Your Name"><br><br>
-
-        <label for="your-email"></label>
-        <input type="email" id="email" placeholder="Your Email"><br><br>
-
-        <label for="enter-message"></label>
-        <textarea id="message" name="message" rows="5" 
-        cols="30" placeholder="Write your message..."></textarea><br><br>
-
-        <button class="submit-btn">Submit→</button>
-    </form>
-    <br><br>
-    <span class="contact-paragraph">Let's Connect and Talk</span>
-    <div class="social-media">
-    <a href="https://wa.me/2349132032703" target="_blank" rel="noopener noreferrer" class="whatsapp-link">
-    <i class="fa-brands fa-whatsapp"></i></a>
-
-    <a href="https://t.me/@john_dev2007" target="_blank" rel="noopener noreferrer" class="telegram-link">
-    <i class="fa-brands fa-telegram"></i></a>
-
-    <a href="https://github.com/Johnhaaland" target="_blank" rel="noopener noreferrer" class="github-link">
-    <i class="fa-brands fa-github"></i></a>
-
-    <a href="https://x.com/@JohnOke110910" target="_blank" rel="noopener noreferrer" class="x-link">
-    <i class="fa-brands fa-x-twitter"></i>
-</a>
-</div>
-    </div>
-    </div>
-    </section>
-
-    <div class="footer">
-    <p class="footer-paragraph">© 2024 OKE JOHN TUNMISE. All rights reserved.</p>
-    </div>
-    <script src="portfolio.js" defer></script>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Oke John Tunmise</span>
+    <span><a href="#">GitHub</a> · <a href="#">twitter</a>
+  </div>
+</footer>
+<script src="portfolio.js" defer></script>
 </body>
 </html>

@@ -1,24 +1,12 @@
-const displayInput =  document.getElementById("display-input");
-const itemList = document.getElementById("item-list");
-const addItems = document.getElementById("add-items-btn");
+const studentScores = [45, 78, 32, 90, 65,28, 85, 50];
 
-addItems.addEventListener("click", function(event) {
-    event.preventDefault();
+let total = 0;
 
-    const itemText = displayInput.value;
+    for (let i = 0; i < studentScores.length; i++) {
+    total += studentScores[i];
+}
 
-    if (itemText.trim() === "") {
-        return;
-    }
-
-    const li = document.createElement("li");
-
-    li.textContent = itemText;
-
-    itemList.appendChild(li);
-
-    displayInput.value = "";
-})
+console.log(total);
 
 
 
